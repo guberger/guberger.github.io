@@ -45,15 +45,6 @@ Submitted to _Automatica_, July 2026 [arXiv](https://arxiv.org/abs/2607.15055)
 
 <article class="publication-entry">
 
-### Synthesizing min-max control barrier functions for switched affine systems
-
-Sara Kamali, Guillaume Berger, Sriram Sankaranarayanan\
-Submitted to _Automatica_, June 2025 [arXiv](https://arxiv.org/abs/2506.10296)
-
-</article>
-
-<article class="publication-entry">
-
 ### Improved compression bounds for scenario decision making
 
 Guillaume Berger\
@@ -62,6 +53,15 @@ _arXiv preprint_, January 2025 [arXiv](https://arxiv.org/abs/2501.08884)
 </article>
 
 ## 2026
+
+<article class="publication-entry">
+
+### Synthesizing min-max control barrier functions for switched affine systems
+
+Sara Kamali, Guillaume Berger, Sriram Sankaranarayanan\
+To appear in _Automatica_, December 2026 [arXiv](https://arxiv.org/abs/2506.10296)
+
+</article>
 
 <article class="publication-entry">
 
