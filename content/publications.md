@@ -95,7 +95,7 @@ _European Control Conference (ECC)_, 2026 [PDF](/assets/papers/2026-on-the-diffe
 ### A path-complete approach for optimal control of switched systems
 
 Léa Ninite, Adrien Banse, Guillaume Berger, Raphaël Jungers\
-To appear in _Hybrid Systems: Computation and Control (HSCC)_, 2026 [PDF](/assets/papers/2026-a-path-complete-approach-for-optimal-control-of-switched-systems.pdf)
+_Hybrid Systems: Computation and Control (HSCC)_, 2026 [PDF](/assets/papers/2026-a-path-complete-approach-for-optimal-control-of-switched-systems.pdf)
 
 </article>
 
